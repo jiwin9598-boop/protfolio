@@ -1,0 +1,265 @@
+h1{
+    text-align: center;
+    color: #ffffff;
+    font-size: 25px;
+    margin-left: 20px;
+    padding: 10px;
+}
+
+.navbar{
+    background-color: #8f0e0e;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: auto;
+}
+.active{
+    color: #2661b4;
+    font-size: 20px;
+    
+}
+.navbar ul{
+    
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin-right: 40px;
+    padding: 10px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    }
+.navbar ul li a:hover{
+    color: #eda372;
+    transition: 0.5s;
+    font-size: 25px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+
+.home {
+    margin-top: -100px;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h2 {
+    font-size: 35px;
+    color: #2b0583;
+}
+
+.home h3 {
+    color: #007bff;
+}
+
+.home p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Button */
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: darkblue;
+
+}
+
+.profile-image{
+    
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+    display: block;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+}
+
+/* Projects Page */
+
+.projects {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.projects h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgb(193, 49, 49);
+}
+
+.project-card h3 {
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    line-height: 1.5;
+}
+
+.project-card h4 {
+    color: #555;
+    margin-top: 15px;
+}
+
+/* About Page */
+.about {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(164, 69, 69);
+}
+
+.about h2 {
+    text-align: center;
+    color: blue;
+    margin-bottom: 20px;
+}
+
+.about h3 {
+    color: blue;
+    margin-top: 25px;
+}
+
+.about p {
+    line-height: 1.6;
+}
+
+.about ul {
+    line-height: 2;
+    padding-left: 25px;
+}
+
+/* Contact Page */
+.contact {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+    text-align: center;
+}
+
+.contact h2 {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.contact h3 {
+    margin-bottom: 15px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact button {
+    padding: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: darkblue;
+}
+
+/* Google Map */
+.map-section {
+    margin-top: 30px;
+}
+
+.map-section h3 {
+    margin-bottom: 15px;
+    color: blue;
+}
+
+.map-section iframe {
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+}
